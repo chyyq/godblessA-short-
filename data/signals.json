@@ -1,0 +1,470 @@
+{
+  "generated_at": "2026-06-07T13:21:58.391669+00:00",
+  "market_date": "2026-06-05",
+  "status": "ok",
+  "capital": 780,
+  "max_trade_usd": 300,
+  "max_positions": 2,
+  "market": {
+    "ticker": "QQQ",
+    "trend": "DOWN",
+    "price": 705.06,
+    "daily_return_pct": -4.8,
+    "ma20": 722.01,
+    "rsi": 47.96,
+    "source_name": "Nasdaq historical OHLCV fallback",
+    "source_url": "https://www.nasdaq.com/market-activity/etf/qqq"
+  },
+  "best_strategy": {
+    "ticker": "TSLA",
+    "date": "2026-06-05",
+    "price": 391.0,
+    "open": 420.5,
+    "high": 424.68,
+    "low": 388.59,
+    "daily_return_pct": -6.56,
+    "ma5": 414.55,
+    "ma20": 425.87,
+    "rsi": 37.29,
+    "volume": 63420180,
+    "volume_ma20": 49887704,
+    "trend": "DOWN",
+    "signal": "BUY",
+    "score": 96,
+    "entry_price": 391.0,
+    "entry_time_estimate": "Next regular session open or intraday retest of entry zone",
+    "take_profit": [
+      430.1,
+      449.65
+    ],
+    "take_profit_time_estimate": "1-5 trading days for first target, 5-15 trading days for stretch target",
+    "stop_loss": 371.45,
+    "stop_loss_time_estimate": "Any daily close below the stop-loss level",
+    "position_suggestion_usd": 300,
+    "holding_window": "1-15 trading days",
+    "reasons": [
+      "Daily drop is at least 5%",
+      "No fundamental negative news flag detected",
+      "RSI14 is below 40"
+    ],
+    "risk_notes": [],
+    "source_name": "Nasdaq historical OHLCV fallback",
+    "source_url": "https://www.nasdaq.com/market-activity/stocks/tsla"
+  },
+  "signals": [
+    {
+      "ticker": "NVDA",
+      "date": "2026-06-05",
+      "price": 205.1,
+      "open": 214.53,
+      "high": 214.87,
+      "low": 204.33,
+      "daily_return_pct": -6.2,
+      "ma5": 217.14,
+      "ma20": 219.1,
+      "rsi": 34.08,
+      "volume": 219655500,
+      "volume_ma20": 177827330,
+      "trend": "DOWN",
+      "signal": "STOP",
+      "score": 90,
+      "entry_price": 205.1,
+      "entry_time_estimate": "Next regular session open or intraday retest of entry zone",
+      "take_profit": [
+        221.51,
+        235.87
+      ],
+      "take_profit_time_estimate": "1-5 trading days for first target, 5-15 trading days for stretch target",
+      "stop_loss": 212.53,
+      "stop_loss_time_estimate": "Any daily close below the stop-loss level",
+      "position_suggestion_usd": 0,
+      "holding_window": "1-15 trading days",
+      "reasons": [
+        "Close is near or below MA5 pullback zone",
+        "RSI14 is outside the 40-60 band",
+        "QQQ trend filter is DOWN"
+      ],
+      "risk_notes": [],
+      "source_name": "Nasdaq historical OHLCV fallback",
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/nvda"
+    },
+    {
+      "ticker": "SOXL",
+      "date": "2026-06-05",
+      "price": 182.54,
+      "open": 230.85,
+      "high": 233.69,
+      "low": 181.81,
+      "daily_return_pct": -30.51,
+      "ma5": 243.83,
+      "ma20": 201.61,
+      "rsi": 53.59,
+      "volume": 108280300,
+      "volume_ma20": 59019646,
+      "trend": "DOWN",
+      "signal": "HOLD",
+      "score": 52,
+      "entry_price": 182.54,
+      "entry_time_estimate": "Next regular session open or intraday retest of entry zone",
+      "take_profit": [
+        197.14,
+        204.44
+      ],
+      "take_profit_time_estimate": "1-5 trading days for first target, 5-15 trading days for stretch target",
+      "stop_loss": 173.41,
+      "stop_loss_time_estimate": "Any daily close below the stop-loss level",
+      "position_suggestion_usd": 0,
+      "holding_window": "1-15 trading days",
+      "reasons": [
+        "SOXL/QQQ has a one-day volatility drop over 3%",
+        "RSI14 is not below 35",
+        "NVDA is breaking below MA20 filter",
+        "QQQ downtrend disables SOXL"
+      ],
+      "risk_notes": [
+        "QQQ is below MA20, so leveraged ETF trades are disabled.",
+        "Volume is above 1.5x the 20-day average."
+      ],
+      "source_name": "Nasdaq historical OHLCV fallback",
+      "source_url": "https://www.nasdaq.com/market-activity/etf/soxl"
+    },
+    {
+      "ticker": "TQQQ",
+      "date": "2026-06-05",
+      "price": 73.05,
+      "open": 81.57,
+      "high": 82.08,
+      "low": 72.68,
+      "daily_return_pct": -14.28,
+      "ma5": 83.62,
+      "ma20": 79.41,
+      "rsi": 46.36,
+      "volume": 118961300,
+      "volume_ma20": 69981106,
+      "trend": "DOWN",
+      "signal": "HOLD",
+      "score": 84,
+      "entry_price": 73.05,
+      "entry_time_estimate": "Next regular session open or intraday retest of entry zone",
+      "take_profit": [
+        78.89,
+        82.55
+      ],
+      "take_profit_time_estimate": "1-5 trading days for first target, 5-15 trading days for stretch target",
+      "stop_loss": 69.4,
+      "stop_loss_time_estimate": "Any daily close below the stop-loss level",
+      "position_suggestion_usd": 0,
+      "holding_window": "1-15 trading days",
+      "reasons": [
+        "QQQ close is below MA20",
+        "QQQ RSI14 is not above 50",
+        "QQQ downtrend disables TQQQ"
+      ],
+      "risk_notes": [
+        "QQQ is below MA20, so leveraged ETF trades are disabled.",
+        "Volume is above 1.5x the 20-day average."
+      ],
+      "source_name": "Nasdaq historical OHLCV fallback",
+      "source_url": "https://www.nasdaq.com/market-activity/etf/tqqq"
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2026-06-05",
+      "price": 391.0,
+      "open": 420.5,
+      "high": 424.68,
+      "low": 388.59,
+      "daily_return_pct": -6.56,
+      "ma5": 414.55,
+      "ma20": 425.87,
+      "rsi": 37.29,
+      "volume": 63420180,
+      "volume_ma20": 49887704,
+      "trend": "DOWN",
+      "signal": "BUY",
+      "score": 96,
+      "entry_price": 391.0,
+      "entry_time_estimate": "Next regular session open or intraday retest of entry zone",
+      "take_profit": [
+        430.1,
+        449.65
+      ],
+      "take_profit_time_estimate": "1-5 trading days for first target, 5-15 trading days for stretch target",
+      "stop_loss": 371.45,
+      "stop_loss_time_estimate": "Any daily close below the stop-loss level",
+      "position_suggestion_usd": 300,
+      "holding_window": "1-15 trading days",
+      "reasons": [
+        "Daily drop is at least 5%",
+        "No fundamental negative news flag detected",
+        "RSI14 is below 40"
+      ],
+      "risk_notes": [],
+      "source_name": "Nasdaq historical OHLCV fallback",
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/tsla"
+    }
+  ],
+  "news": [
+    {
+      "title": "Direxion’s 3x Tech ETF TECL Collapsed 19.93% Friday While XLK Fell Just 6.66%: Here’s Why",
+      "source": "Yahoo Finance - NVDA",
+      "url": "https://247wallst.com/investing/2026/06/07/direxions-3x-tech-etf-tecl-collapsed-19-93-friday-while-xlk-fell-just-6-66-heres-why/?.tsrc=rss",
+      "published_at": "2026-06-07T13:15:20+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "80% of Wegovy Pill Users Never Took a Weight Loss Drug Before. Does This Number Change the Entire Novo Nordisk Bear Case?",
+      "source": "Yahoo Finance - NVDA",
+      "url": "https://www.fool.com/investing/2026/06/07/80-of-wegovy-pill-users-never-took-a-weight-loss/?.tsrc=rss",
+      "published_at": "2026-06-07T13:05:00+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Banks Are Paying Again: 5 Financial Dividend Stocks After the Stress Tests",
+      "source": "Yahoo Finance - NVDA",
+      "url": "https://247wallst.com/investing/2026/06/07/banks-are-paying-again-5-financial-dividend-stocks-after-the-stress-tests/?.tsrc=rss",
+      "published_at": "2026-06-07T13:04:00+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "What Jensen Huang Just Said About Elon Musk Shows Why Tesla May Be Worth More Than SpaceX",
+      "source": "Yahoo Finance - NVDA",
+      "url": "https://247wallst.com/investing/2026/06/07/what-jensen-huang-just-said-about-elon-musk-shows-why-tesla-may-be-worth-more-than-spacex/?.tsrc=rss",
+      "published_at": "2026-06-07T12:58:19+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why GE Vernova Stock Fell Nearly 11% in May",
+      "source": "Yahoo Finance - NVDA",
+      "url": "https://www.fool.com/investing/2026/06/07/why-ge-vernova-stock-fell-nearly-11-in-may/?.tsrc=rss",
+      "published_at": "2026-06-07T12:56:14+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "$10,000 in SOXL Became $131,000 in 13 Months, but Almost Nobody Held It",
+      "source": "Yahoo Finance - SOXL",
+      "url": "https://247wallst.com/investing/2026/06/02/10000-in-soxl-became-131000-in-13-months-but-almost-nobody-held-it/?.tsrc=rss",
+      "published_at": "2026-06-02T12:55:24+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "SOXL"
+      ]
+    },
+    {
+      "title": "Leveraged ETFs for Investors Seeking Bold Tactical Opportunities",
+      "source": "Yahoo Finance - SOXL",
+      "url": "https://finance.yahoo.com/markets/options/articles/leveraged-etfs-investors-seeking-bold-140200305.html?.tsrc=rss",
+      "published_at": "2026-05-29T14:02:00+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "SOXL"
+      ]
+    },
+    {
+      "title": "The Most-Compared ETFs Right Now — And What They Reveal",
+      "source": "Yahoo Finance - SOXL",
+      "url": "http://www.etf.com/sections/news/most-compared-etfs-right-now-and-what-they-reveal?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+      "published_at": "2026-05-28T23:00:00+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "SOXL"
+      ]
+    },
+    {
+      "title": "ETF Turns $100k to $1.28m in 1 Year. Reddit Says It’ll Double Again",
+      "source": "Yahoo Finance - SOXL",
+      "url": "https://247wallst.com/investing/2026/05/28/etf-turns-100k-to-1-28m-in-1-year-reddit-says-itll-double-again/?.tsrc=rss",
+      "published_at": "2026-05-28T14:12:53+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "SOXL"
+      ]
+    },
+    {
+      "title": "SOXL Lost 90 Percent in 2022 While Semiconductors Themselves Fell 35 Percent, And the Daily Reset Math Hasn’t Changed",
+      "source": "Yahoo Finance - SOXL",
+      "url": "https://247wallst.com/investing/2026/05/26/soxl-lost-90-percent-in-2022-while-semiconductors-themselves-fell-35-percent-and-the-daily-reset-math-hasnt-changed/?.tsrc=rss",
+      "published_at": "2026-05-26T22:00:16+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "SOXL"
+      ]
+    },
+    {
+      "title": "$10K Investment, $150 a Week – A Millionaire in 10 Years? This ETF Made It Happen",
+      "source": "Yahoo Finance - TQQQ",
+      "url": "https://247wallst.com/investing/2026/06/04/10k-investment-150-a-week-a-millionaire-in-10-years-this-etf-made-it-happen/?.tsrc=rss",
+      "published_at": "2026-06-04T16:55:36+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TQQQ"
+      ]
+    },
+    {
+      "title": "Investor Turns $70K to $4M Using This S&P 500 Bull ETF",
+      "source": "Yahoo Finance - TQQQ",
+      "url": "https://247wallst.com/investing/2026/05/28/investor-turns-70k-to-4m-using-this-sp-500-bull-etf/?.tsrc=rss",
+      "published_at": "2026-05-28T15:00:01+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TQQQ"
+      ]
+    },
+    {
+      "title": "These Four Red-Hot ETFs Have Left SPY Trailing In 2026",
+      "source": "Yahoo Finance - TQQQ",
+      "url": "https://stocktwits.com/news-articles/markets/equity/these-four-red-hot-etfs-have-left-spy-trailing-in-2026/cZgaHZeRepS?.tsrc=rss",
+      "published_at": "2026-05-26T07:20:53+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TQQQ"
+      ]
+    },
+    {
+      "title": "TQQQ’s 3x Promise Quietly Cost Holders 81 Percent in 2022 While the Nasdaq Fell Just 33 Percent",
+      "source": "Yahoo Finance - TQQQ",
+      "url": "https://247wallst.com/investing/2026/05/25/tqqqs-3x-promise-quietly-cost-holders-81-percent-in-2022-while-the-nasdaq-fell-just-33-percent/?.tsrc=rss",
+      "published_at": "2026-05-25T14:00:02+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TQQQ"
+      ]
+    },
+    {
+      "title": "“Wait for the First Dip and Then Come In.” How Wall Street Experts Are Playing the SpaceX IPO.",
+      "source": "Yahoo Finance - TSLA",
+      "url": "https://247wallst.com/investing/2026/06/07/wait-for-the-first-dip-and-then-come-in-how-wall-street-experts-are-playing-the-spacex-ipo/?.tsrc=rss",
+      "published_at": "2026-06-07T12:11:22+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "title": "Patrick Bet-David Show’s Adam Sosnick Compares His Bitcoin 'Dry Powder' To The Tesla Cash That Built SpaceX",
+      "source": "Yahoo Finance - TSLA",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-dry-powder-cash-that-built-spacex-adam-sosnick-pbd-podcast/cZ0sDrLRe6g?.tsrc=rss",
+      "published_at": "2026-06-07T11:58:00+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "title": "Why Growth Investors Should Avoid the SpaceX IPO",
+      "source": "Yahoo Finance - TSLA",
+      "url": "https://www.fool.com/investing/2026/06/07/why-growth-investors-should-avoid-the-spacex-ipo/?.tsrc=rss",
+      "published_at": "2026-06-07T11:25:00+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "title": "Where do Waymo and Tesla currently stand in the AV race?",
+      "source": "Yahoo Finance - TSLA",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/where-waymo-tesla-currently-stand-075122807.html?.tsrc=rss",
+      "published_at": "2026-06-07T07:51:22+00:00",
+      "negative_flag": false,
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "title": "100 days of the Iran war: How global markets and the economy have been affected, in charts",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/06/07/iran-war-100-days-trump-stocks-sp500-bonds-oil.html",
+      "published_at": "2026-06-07T05:00:01+00:00",
+      "negative_flag": false,
+      "tickers": []
+    },
+    {
+      "title": "Chinese EVs may hit U.S. within a few years, one way or another",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/06/06/chinese-evs-auto-sales-manufacturing-us.html",
+      "published_at": "2026-06-06T13:35:07+00:00",
+      "negative_flag": false,
+      "tickers": []
+    },
+    {
+      "title": "Harry's and Coterie owner Mammoth Brands has ambitions to be the next CPG giant",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/06/07/harrys-coterie-owner-mammoth-brands-growth-ipo-rumors.html",
+      "published_at": "2026-06-07T12:00:01+00:00",
+      "negative_flag": false,
+      "tickers": []
+    },
+    {
+      "title": "Global week ahead: Soccer isn't the only thing that's kicking off",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/06/07/investors-watch-world-cup-ai-stocks-spacex-ipo.html",
+      "published_at": "2026-06-07T05:00:01+00:00",
+      "negative_flag": false,
+      "tickers": []
+    },
+    {
+      "title": "Top Wall Street analysts recommend these 3 dividend stocks for solid returns",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/06/07/top-analysts-recommend-these-3-dividend-stocks-for-solid-returns.html",
+      "published_at": "2026-06-07T12:21:24+00:00",
+      "negative_flag": false,
+      "tickers": []
+    },
+    {
+      "title": "U.S. confirms second Texas screwworm case, Canada restricts livestock imports",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/06/06/us-confirms-second-texas-screwworm-case.html",
+      "published_at": "2026-06-06T19:33:38+00:00",
+      "negative_flag": false,
+      "tickers": []
+    }
+  ],
+  "sources": [
+    {
+      "name": "Yahoo Finance daily OHLCV",
+      "url": "https://finance.yahoo.com/"
+    },
+    {
+      "name": "Nasdaq historical OHLCV fallback",
+      "url": "https://www.nasdaq.com/market-activity"
+    },
+    {
+      "name": "Yahoo Finance RSS",
+      "url": "https://feeds.finance.yahoo.com/"
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "url": "https://www.cnbc.com/markets/"
+    }
+  ],
+  "rules": {
+    "tickers": [
+      "NVDA",
+      "SOXL",
+      "TQQQ",
+      "TSLA"
+    ],
+    "market_filter": "QQQ Close > MA20 enables trend and leveraged ETF trades; QQQ below MA20 disables SOXL/TQQQ.",
+    "capital": 780,
+    "max_trade_usd": 300,
+    "max_positions": 2,
+    "loss_rule": "Stop trading after 3 consecutive losses.",
+    "take_profit": "Take profit at +8% to +15% according to ticker setup.",
+    "source_note": "Signals are generated from daily OHLCV data and public market news; they are decision support, not investment advice."
+  }
+}

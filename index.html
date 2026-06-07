@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>美股短线量化监测</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">UST-QSS · Daily Quant Signals</p>
+        <h1>美股短线量化监测</h1>
+      </div>
+      <div class="status-stack">
+        <span id="dataStatus" class="pill">加载中</span>
+        <span id="updatedAt" class="muted">等待数据</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="main-column">
+        <section class="market-strip" aria-label="市场过滤器">
+          <div>
+            <span class="label">QQQ 市场过滤</span>
+            <strong id="marketTrend">--</strong>
+          </div>
+          <div>
+            <span class="label">QQQ 价格</span>
+            <strong id="marketPrice">--</strong>
+          </div>
+          <div>
+            <span class="label">MA20</span>
+            <strong id="marketMa20">--</strong>
+          </div>
+          <div>
+            <span class="label">RSI14</span>
+            <strong id="marketRsi">--</strong>
+          </div>
+        </section>
+
+        <section class="section-block" aria-labelledby="bestTitle">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">今日评分最高策略</p>
+              <h2 id="bestTitle">每日策略分析</h2>
+            </div>
+            <button id="refreshButton" class="icon-button" type="button" title="重新读取今日数据" aria-label="重新读取今日数据">↻</button>
+          </div>
+          <div id="bestStrategy" class="best-panel"></div>
+        </section>
+
+        <section class="section-block" aria-labelledby="signalsTitle">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">NVDA / SOXL / TQQQ / TSLA</p>
+              <h2 id="signalsTitle">信号看板</h2>
+            </div>
+            <div class="segmented" role="tablist" aria-label="信号视图">
+              <button class="segment active" data-view="cards" type="button">卡片</button>
+              <button class="segment" data-view="table" type="button">表格</button>
+            </div>
+          </div>
+          <div id="signalCards" class="signal-grid"></div>
+          <div id="signalTableWrap" class="table-wrap hidden"></div>
+        </section>
+
+        <section class="section-block" aria-labelledby="newsTitle">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Yahoo Finance / CNBC</p>
+              <h2 id="newsTitle">市场新闻</h2>
+            </div>
+          </div>
+          <div id="newsList" class="news-list"></div>
+        </section>
+      </section>
+
+      <aside class="side-column" aria-label="交易记录与风险">
+        <section class="panel">
+          <div class="section-head compact">
+            <div>
+              <p class="eyebrow">本地记忆</p>
+              <h2>交易记录</h2>
+            </div>
+            <button id="clearClosedButton" class="text-button" type="button">清理已卖出</button>
+          </div>
+
+          <form id="tradeForm" class="trade-form">
+            <label>
+              标的
+              <select id="tradeTicker" required></select>
+            </label>
+            <label>
+              买入价
+              <input id="buyPrice" type="number" step="0.01" min="0" required />
+            </label>
+            <label>
+              买入金额 USD
+              <input id="buyAmount" type="number" step="1" min="1" max="300" required />
+            </label>
+            <label>
+              买入时间
+              <input id="buyTime" type="datetime-local" required />
+            </label>
+            <button class="primary-button" type="submit">记录买入</button>
+          </form>
+
+          <div id="riskPanel" class="risk-panel"></div>
+          <div id="alerts" class="alerts"></div>
+          <div id="positions" class="positions"></div>
+        </section>
+
+        <section class="panel">
+          <p class="eyebrow">交易纪律</p>
+          <ul id="rulesList" class="rules-list"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <dialog id="signalDialog" class="dialog">
+      <button id="closeDialog" class="dialog-close" type="button" aria-label="关闭">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
